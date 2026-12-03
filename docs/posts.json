@@ -1,84 +1,148 @@
 {
-  "updated": "2026.12.03 04:58",
+  "updated": "2026.12.04 08:38",
   "posts": [
     {
-      "id": "3b831249c5ae",
+      "id": "602c6df6deae",
       "source_id": "notice",
       "source_name": "공지사항",
-      "title": "[세종앵커사업단][평생교육원] (교육생 모집) 세종평생교육대학협의체와 함께하는 대학별 AI 실무 교육",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161098&article.offset=0&articleLimit=10&noCat=32",
+      "title": "[세종앵커사업단] 디자인 지적재산권 및 특허출원 특강 개최 안내",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161153&article.offset=0&articleLimit=10&noCat=32",
       "date": ""
     },
     {
-      "id": "f52d57484ac6",
+      "id": "8ef7aa023e92",
       "source_id": "notice",
       "source_name": "공지사항",
-      "title": "[제26-57호] 전자전기공학부 전기소자 및 기타류 소모품 40종 구입",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161097&article.offset=0&articleLimit=10&noCat=36",
+      "title": "[기계시스템디자인공학과] 26-2 기말고사 시험 보조요원 모집(~12/7까지)",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161152&article.offset=0&articleLimit=10&noCat=29",
       "date": ""
     },
     {
-      "id": "188bd90a4360",
+      "id": "21f32d0acaef",
       "source_id": "notice",
       "source_name": "공지사항",
-      "title": "[기초과학과] 2026-2학기 대학물리(2) 기말고사 시험감독 보조요원 모집",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161096&article.offset=0&articleLimit=10&noCat=29",
-      "date": ""
-    },
-    {
-      "id": "41c67b558f40",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "[제26-56호] 세종 디자인컨버전스학부 워크스테이션 5대 구입",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161093&article.offset=0&articleLimit=10&noCat=36",
-      "date": ""
-    },
-    {
-      "id": "5263f82e0bb7",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "[삼성드림클래스] 2027년 대학생멘토 선발 공고",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161092&article.offset=0&articleLimit=10&noCat=501",
-      "date": ""
-    },
-    {
-      "id": "5cebad383489",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "2026학년도 동계계절학기 학점교류 학생 학번조회 안내(안)",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161084&article.offset=0&articleLimit=10&noCat=500",
+      "title": "시험 중 부정행위 제재 규정 안내(학생용)",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161148&article.offset=0&articleLimit=10&noCat=500",
       "date": "첨부파일"
     },
     {
-      "id": "9ad8c36b4b37",
+      "id": "dc582b16ba79",
       "source_id": "notice",
       "source_name": "공지사항",
-      "title": "[컴퓨터공학과] 2026-2학기 기말고사 시험 감독 추가 모집",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161074&article.offset=0&articleLimit=10&noCat=29",
+      "title": "[세종앵커사업단][평생교육원] (교육생 모집) 초등돌봄(늘봄) 공동 캠프 강사연수 참여 신청",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161147&article.offset=0&articleLimit=10&noCat=32",
       "date": ""
     },
     {
-      "id": "16c56f4116a9",
+      "id": "9fdea5d4a269",
       "source_id": "notice",
       "source_name": "공지사항",
-      "title": "홍익대학교 영자신문사 Tidings에서 신입기자를 모집합니다!",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161072&article.offset=0&articleLimit=10&noCat=514",
+      "title": "[컴퓨터공학과] 26-2 기말고사 시험 보조요원 추가모집 (금요일 오후 8-10시)",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161137&article.offset=0&articleLimit=10&noCat=29",
+      "date": ""
+    },
+    {
+      "id": "d74e1ad0c645",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "[서울] 기획처 온라인커뮤니케이션실 - 대학원생 봉사장학생(디자이너) 모집 공고",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161135&article.offset=0&articleLimit=10&noCat=29",
       "date": "첨부파일"
     },
     {
-      "id": "d919a366ccef",
+      "id": "716ed83cebff",
       "source_id": "notice",
       "source_name": "공지사항",
-      "title": "[경영대학] 2026-2학기 경영대학 기말고사 시험 감독 보조요원 모집(추가모집)",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161071&article.offset=0&articleLimit=10&noCat=29",
+      "title": "[서울] 온라인커뮤니케이션실 - 사진기자 근로 학생 모집 공고",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161134&article.offset=0&articleLimit=10&noCat=501",
       "date": ""
     },
     {
-      "id": "661c7638416a",
+      "id": "70bbb3106a1c",
       "source_id": "notice",
       "source_name": "공지사항",
-      "title": "[디자인예술경영학부] 2026-2 기말고사 시험감독 보조요원 모집 (야간)",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161069&article.offset=0&articleLimit=10&noCat=29",
+      "title": "[기초과학과] 12/7(월) 2026-2학기 대학화학실험(2) 기말고사 시험감독 보조요원 모집",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161130&article.offset=0&articleLimit=10&noCat=29",
+      "date": ""
+    },
+    {
+      "id": "47eccad2514a",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "[DB김준기문화재단] 제17회 DB보험금융공모전(IFC) 안내",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161118&article.offset=0&articleLimit=10&noCat=501",
+      "date": ""
+    },
+    {
+      "id": "434731917724",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "[제26-58호] 산학협력단 공간 이전(제1강의동(Z1)·제4강의동(Z4) → 사회교육관)에 따른 이사업체 선정",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161115&article.offset=0&articleLimit=10&noCat=36",
+      "date": ""
+    },
+    {
+      "id": "7b442549a7c7",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[홍보][루트임팩트] Trailmark Frontier(사회혁신 리더십 과정) 1기 모집",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161163&article.offset=0&articleLimit=10",
+      "date": ""
+    },
+    {
+      "id": "20664971d081",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[홍보][SK쉴더스] 사이버보안 현직자 직무 특강 및 루키즈 8기 「AI 사이버보안·SOC 스페셜리스트 양성과정」",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161162&article.offset=0&articleLimit=10",
+      "date": ""
+    },
+    {
+      "id": "f3c55435279c",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[홍보] [성북문화재단] 제4회 성북문화도시포럼 「사람과 장소, 문화를 잇는 성북의 다음」",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161158&article.offset=0&articleLimit=10",
+      "date": ""
+    },
+    {
+      "id": "fc6996560983",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[홍보] 수원시립미술관 SUMA 윈터 페스티벌 조운과 좋은 친구들무료 공연 개최",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161157&article.offset=0&articleLimit=10",
+      "date": ""
+    },
+    {
+      "id": "4ceb70c894ae",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[홍보] 2026 오산 e스포츠 페스타 개최에 따른 참가자 모집",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161156&article.offset=0&articleLimit=10",
+      "date": ""
+    },
+    {
+      "id": "5c9b39eb8d1c",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[홍보] LG CNS AM Inspire Camp 8기 교육생 모집",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161111&article.offset=0&articleLimit=10",
+      "date": ""
+    },
+    {
+      "id": "2b9776781fa8",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[홍보]서울대학교 산학협력단 빅데이터 AI 핀테크 고급 전문가 과정 15·16기",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161108&article.offset=0&articleLimit=10",
+      "date": ""
+    },
+    {
+      "id": "0602e548a6c2",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[홍보][포텐업] 게임 개발 트랙 6기 (K-Digital Training) 모집",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161107&article.offset=0&articleLimit=10",
       "date": ""
     },
     {
@@ -95,70 +159,6 @@
       "source_name": "행사/공모전",
       "title": "[홍보] 대구 달성 발굴조사 성과 학술대회」 개최 안내 및 참석",
       "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161041&article.offset=0&articleLimit=10",
-      "date": ""
-    },
-    {
-      "id": "bda4b66492d8",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[홍보] 청주선사박물관 건립을 위한 학술대회 개최 알림 및 홍보",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161039&article.offset=0&articleLimit=10",
-      "date": ""
-    },
-    {
-      "id": "75ad8f58e37e",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[홍보] 제6회 서울도시건축비엔날레 프리비엔날레 개최 안내",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161038&article.offset=0&articleLimit=10",
-      "date": ""
-    },
-    {
-      "id": "d92925c5ed52",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[모집] 제5기 공정병역 국민모니터단 모집",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161037&article.offset=0&articleLimit=10",
-      "date": "첨부파일"
-    },
-    {
-      "id": "bc042b635835",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "학술지 「교육과정평가연구」 제30권 제1호 게재 논문 모집 안내",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161026&article.offset=0&articleLimit=10",
-      "date": "첨부파일"
-    },
-    {
-      "id": "4a3262258dc0",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "2027년 IIASA 박사과정생 하계연수프로그램(YSSP) 홍보",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161025&article.offset=0&articleLimit=10",
-      "date": "첨부파일"
-    },
-    {
-      "id": "e8f1fe85fa88",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "「제11회 국민노후보장패널조사 학술대회」 연구계획서 공모",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161024&article.offset=0&articleLimit=10",
-      "date": "첨부파일"
-    },
-    {
-      "id": "027d7d8cc40c",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[평생학습사회](KCI 등재지) 제23권 제1호 논문 모집 안내",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161023&article.offset=0&articleLimit=10",
-      "date": "첨부파일"
-    },
-    {
-      "id": "bc44b7c62c0f",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[홍보] [마포청년창업취업지원센터 나루] 12월 취·창업 및 힐링 프로그램 홍보",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161020&article.offset=0&articleLimit=10",
       "date": ""
     }
   ]
