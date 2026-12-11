@@ -1,6 +1,38 @@
 {
-  "updated": "2026.12.10 21:52",
+  "updated": "2026.12.11 22:34",
   "posts": [
+    {
+      "id": "76861aa87d3c",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "[중앙도서관]  동계방학 중 도서관 운영 안내",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161488&article.offset=0&articleLimit=10&noCat=29",
+      "date": ""
+    },
+    {
+      "id": "12b1fcd82e13",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "[중앙도서관] 도서관 자료열람실 12월 휴실 안내",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161487&article.offset=0&articleLimit=10&noCat=29",
+      "date": ""
+    },
+    {
+      "id": "7e218d3f96d2",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "[중앙도서관] 제4공학관(T동) 석면 제거 공사에 따른 일반열람실 이용 제한 안내",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161486&article.offset=0&articleLimit=10&noCat=29",
+      "date": ""
+    },
+    {
+      "id": "9c5420e694d2",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "[세종] 동계방학 중 전산실습실 및 자유이용실 이용 안내",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161476&article.offset=0&articleLimit=10&noCat=32",
+      "date": ""
+    },
     {
       "id": "850c1e2c497b",
       "source_id": "notice",
@@ -50,35 +82,19 @@
       "date": ""
     },
     {
-      "id": "3936dc20b515",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "2026학년도 2학기 사이버강좌 기말고사 응시자 유의사항",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161382&article.offset=0&articleLimit=10&noCat=500",
+      "id": "bcf8d6b95595",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[모집] 2027 부평구청소년수련관 16기 대학생서포터즈 모집",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161471&article.offset=0&articleLimit=10",
       "date": ""
     },
     {
-      "id": "8b0f2239c8c7",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "[Questionnaire] Visa Extension or Home Return/[问卷] 签证延期或回国意向调查",
-      "url": "https://www.hongik.ac.kr/kr/education/notice-grad.do?mode=view&articleNo=161340&noCat=742",
-      "date": ""
-    },
-    {
-      "id": "26aa2a35c7a7",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "[서울] 26학년도 동계방학 학생회관 공사에 따른 여학생휴게실 폐쇄 안내",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161338&article.offset=0&articleLimit=10&noCat=514",
-      "date": ""
-    },
-    {
-      "id": "7666cc462ed2",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "대학교육혁신사업단 보조인력(디자인) 모집공고",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161322&article.offset=0&articleLimit=10&noCat=513",
+      "id": "39e5e146ae1f",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[모집]  제11대 아산시 어린이·청소년의회 대학생 멘토 모집 안내 및 홍보",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161470&article.offset=0&articleLimit=10",
       "date": "첨부파일"
     },
     {
@@ -144,22 +160,6 @@
       "title": "[홍보] 제14기 의약품안전지킴이 모집",
       "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161349&article.offset=0&articleLimit=10",
       "date": ""
-    },
-    {
-      "id": "b9d5c8886755",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[홍보] 국립세계문자박물관 모우먼트 기자단 2기 모집",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161348&article.offset=0&articleLimit=10",
-      "date": ""
-    },
-    {
-      "id": "c5860258f808",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[공모] 제30회 보령머드축제 공식 포스터 디자인 공모전",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161347&article.offset=0&articleLimit=10",
-      "date": "첨부파일"
     }
   ]
 }
