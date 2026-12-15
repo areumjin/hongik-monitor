@@ -1,6 +1,46 @@
 {
-  "updated": "2026.12.14 21:20",
+  "updated": "2026.12.16 03:12",
   "posts": [
+    {
+      "id": "b48251cf7c2d",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "[DB김준기문화재단] 2027 DB김준기문화재단 장학생 드림리더 4기 모집",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161592&article.offset=0&articleLimit=10&noCat=501",
+      "date": ""
+    },
+    {
+      "id": "2692c23fe341",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "대학 「학칙」 개정(안) 공고",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161589&article.offset=0&articleLimit=10&noCat=29",
+      "date": "첨부파일"
+    },
+    {
+      "id": "7e588d9f833e",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "혁신성장캠퍼스 신축공사 통학로 안전대책 설명회",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161587&article.offset=0&articleLimit=10&noCat=29",
+      "date": ""
+    },
+    {
+      "id": "d148053ac359",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "[세종앵커사업단][모집] AX 특화 분야 신규 교과목 개발 참여 교원 모집 안내",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161586&article.offset=0&articleLimit=10&noCat=32",
+      "date": "첨부파일"
+    },
+    {
+      "id": "fc413787afa5",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "[재공지] 대학교육혁신사업단 보조인력(디자인 가능자) 모집",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161580&article.offset=0&articleLimit=10&noCat=513",
+      "date": "첨부파일"
+    },
     {
       "id": "dac51a78b010",
       "source_id": "notice",
@@ -42,44 +82,28 @@
       "date": ""
     },
     {
-      "id": "87caeb8ce167",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "[용운장학재단] 2027년 제40기 용운장학생 모집",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161514&article.offset=0&articleLimit=10&noCat=501",
+      "id": "4bab0f040e55",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[홍보] 결재문서 : 2027년 제22기 대한민국 바로알림단(Friends of Korea) 모집",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161590&article.offset=0&articleLimit=10",
+      "date": "첨부파일"
+    },
+    {
+      "id": "4346f06edd6f",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[홍보]제주·인천·AWS 글로벌 AI × SPACE 챌린지 참가자 모집 (~12/18)",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161583&article.offset=0&articleLimit=10",
       "date": ""
     },
     {
-      "id": "1406b5845418",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "2027학년도 전과 면접전형 안내(서울캠퍼스, \"서울캠 내 전과\" 및 \"세종캠→서울캠 전과\" 지원학생 대상)",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161511&article.offset=0&articleLimit=10&noCat=500",
-      "date": ""
-    },
-    {
-      "id": "6eb1c27dfb24",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "2027학년도 전과 면접전형 안내(세종캠퍼스)",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161508&article.offset=0&articleLimit=10&noCat=500",
-      "date": ""
-    },
-    {
-      "id": "71002899ccb1",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "전자전기공학부에서 26-2 기말고사 시험감독 보조요원을 모집합니다",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161505&article.offset=0&articleLimit=10&noCat=29",
-      "date": ""
-    },
-    {
-      "id": "76861aa87d3c",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "[중앙도서관]  동계방학 중 도서관 운영 안내",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161488&article.offset=0&articleLimit=10&noCat=29",
-      "date": ""
+      "id": "0116879c4a5a",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "2026 하반기 SeMA 아카데미 참여 및 홍보",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161570&article.offset=0&articleLimit=10",
+      "date": "첨부파일"
     },
     {
       "id": "eb38803242b3",
@@ -135,30 +159,6 @@
       "source_name": "행사/공모전",
       "title": "[홍보] 2027학년도 반도체 하이테크과정 모집",
       "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161454&article.offset=0&articleLimit=10",
-      "date": ""
-    },
-    {
-      "id": "9d539bb5b406",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "「시민청 시민·전문가 열린 포럼」 개최",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161403&article.offset=0&articleLimit=10",
-      "date": ""
-    },
-    {
-      "id": "8cddcdfc6fe8",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[홍보] 'XR로 배우는 생활 속 공학' 수강 안내 및 홍보",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161386&article.offset=0&articleLimit=10",
-      "date": ""
-    },
-    {
-      "id": "066b11e35ea1",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[홍보] 진주실크박물관 기획전「진주의 날+씨」개최 안내",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161351&article.offset=0&articleLimit=10",
       "date": ""
     }
   ]
