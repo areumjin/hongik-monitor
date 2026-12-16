@@ -1,6 +1,30 @@
 {
-  "updated": "2026.12.16 03:12",
+  "updated": "2026.12.16 19:56",
   "posts": [
+    {
+      "id": "5ca4ea7090e3",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "[제26-61호] (산학협력단) 원격 제어 모듈 1개, 전압 출력 모듈 1개 외 14종(서정환 교수)",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161616&article.offset=0&articleLimit=10&noCat=36",
+      "date": ""
+    },
+    {
+      "id": "69abaa8f2f91",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "국제언어교육원 한국어교원 모집 안내",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161610&article.offset=0&articleLimit=10&noCat=35",
+      "date": "첨부파일"
+    },
+    {
+      "id": "b5f7c351cf3a",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "[인문사회융합인재양성사업단] HUSS 창업 부트캠프 『HIVE : Local Value Makers』(27.1.18~20) 신청 안내",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161600&article.offset=0&articleLimit=10&noCat=514",
+      "date": ""
+    },
     {
       "id": "b48251cf7c2d",
       "source_id": "notice",
@@ -58,27 +82,27 @@
       "date": "첨부파일"
     },
     {
-      "id": "9e970e100fba",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "[제26-60호] 컴퓨터공학과 노트북 32대, 모니터 1대 구입",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161531&article.offset=0&articleLimit=10&noCat=36",
+      "id": "107aa1af9ac2",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[모집] [사회복지법인 백암복지재단] 2027년 주거지원장학생 모집",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161620&article.offset=0&articleLimit=10",
+      "date": "첨부파일"
+    },
+    {
+      "id": "dea8eecae50b",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[홍보] 「한반도 안보 위기에 따른 국제인도법적 쟁점과 과제」 학술대회(1. 7.) 개최 안내",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161619&article.offset=0&articleLimit=10",
       "date": ""
     },
     {
-      "id": "f96c4e05aa3f",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "[대학혁신지원사업] 2026-동계 기초학습역량강화(미술) 프로그램 참여자 모집",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161528&article.offset=0&articleLimit=10&noCat=511",
-      "date": ""
-    },
-    {
-      "id": "b4bb31fc30a0",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "[대학혁신지원사업/취업진로지원센터] 대기업 채용대비 취업스쿨 참가자 모집(~12/23 10:00)",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161516&article.offset=0&articleLimit=10&noCat=396",
+      "id": "27d6fc98256b",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[홍보] 수원시립미술관 '12월 문화가 있는 날'무료 입장 및 런치 콘서트 개최 홍보",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161618&article.offset=0&articleLimit=10",
       "date": ""
     },
     {
@@ -136,30 +160,6 @@
       "title": "[모집]  제11대 아산시 어린이·청소년의회 대학생 멘토 모집 안내 및 홍보",
       "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161470&article.offset=0&articleLimit=10",
       "date": "첨부파일"
-    },
-    {
-      "id": "e1d60dae8fd9",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[홍보]'메타넷그룹 채용연계형 AI 서비스 인프라·플랫폼 엔지니어' 양성과정",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161456&article.offset=0&articleLimit=10",
-      "date": ""
-    },
-    {
-      "id": "8a14ba4bc2c8",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[홍보]나노종합기술원 나노전문인력양성 및 일자리지원사업 30기 교육생 모집",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161455&article.offset=0&articleLimit=10",
-      "date": ""
-    },
-    {
-      "id": "edfbf110953c",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[홍보] 2027학년도 반도체 하이테크과정 모집",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161454&article.offset=0&articleLimit=10",
-      "date": ""
     }
   ]
 }
