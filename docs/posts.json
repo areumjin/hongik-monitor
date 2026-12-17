@@ -1,6 +1,22 @@
 {
-  "updated": "2026.12.16 19:56",
+  "updated": "2026.12.17 13:34",
   "posts": [
+    {
+      "id": "759f9f0fa0c0",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "[중앙도서관x강원대학교 외국학술지지원센터] 생명공학 분야 외국학술지 무료 원문복사 신청 안내",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161657&article.offset=0&articleLimit=10&noCat=29",
+      "date": ""
+    },
+    {
+      "id": "a17b43d074fc",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "[서울지방병무청] 병역판정검사 일자 및 장소 본인선택 안내",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161631&article.offset=0&articleLimit=10&noCat=29",
+      "date": ""
+    },
     {
       "id": "5ca4ea7090e3",
       "source_id": "notice",
@@ -66,20 +82,20 @@
       "date": "첨부파일"
     },
     {
-      "id": "dac51a78b010",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "[홍익대학교 앵커사업단] 세종 홍익 디지털콘텐츠 일자리 박람회",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161546&article.offset=0&articleLimit=10&noCat=32",
+      "id": "1128688c1e0f",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[홍보][청년취업사관학교] AI⁺ Academy 교육생 모집",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161653&article.offset=0&articleLimit=10",
       "date": ""
     },
     {
-      "id": "beb81a2fc6e8",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "[중요/변경] 2026학년도 홍익 Research Frontier 프로그램 결과보고서 제출 및 추가접수 안내(~1/7)",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161545&article.offset=0&articleLimit=10&noCat=29",
-      "date": "첨부파일"
+      "id": "16cf2f9beb36",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[홍보][초록우산]<제5기 초록우산 대학생 멤버십> 참가 모집",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161652&article.offset=0&articleLimit=10",
+      "date": ""
     },
     {
       "id": "107aa1af9ac2",
@@ -143,22 +159,6 @@
       "source_name": "행사/공모전",
       "title": "AI 신약 설계 공모전(CUBE 2027) 안내 및 교내 홍보",
       "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161542&article.offset=0&articleLimit=10",
-      "date": "첨부파일"
-    },
-    {
-      "id": "bcf8d6b95595",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[모집] 2027 부평구청소년수련관 16기 대학생서포터즈 모집",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161471&article.offset=0&articleLimit=10",
-      "date": ""
-    },
-    {
-      "id": "39e5e146ae1f",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[모집]  제11대 아산시 어린이·청소년의회 대학생 멘토 모집 안내 및 홍보",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161470&article.offset=0&articleLimit=10",
       "date": "첨부파일"
     }
   ]
