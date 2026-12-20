@@ -1,6 +1,22 @@
 {
-  "updated": "2026.12.18 12:51",
+  "updated": "2026.12.20 12:34",
   "posts": [
+    {
+      "id": "1757755ee1ca",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "(추가모집)[국제언어교육원]26학년도 겨울 학기 정규 어학(대학원 외국어자격시험 대체강좌,맞춤형) 강좌 안내",
+      "url": "https://www.hongik.ac.kr/kr/education/notice-undergrad.do?mode=view&articleNo=161734&noCat=23",
+      "date": ""
+    },
+    {
+      "id": "ff4b08d9e2e9",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "(세종캠퍼스) 2026 동계 계절학기 폐강과목 공지 및 수강철회/환불신청 안내(~12.21(월) 16시까지)",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161728&article.offset=0&articleLimit=10&noCat=32",
+      "date": "첨부파일"
+    },
     {
       "id": "6f61312ae99d",
       "source_id": "notice",
@@ -63,22 +79,6 @@
       "source_name": "공지사항",
       "title": "[중앙도서관x강원대학교 외국학술지지원센터] 생명공학 분야 외국학술지 무료 원문복사 신청 안내",
       "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161657&article.offset=0&articleLimit=10&noCat=29",
-      "date": ""
-    },
-    {
-      "id": "a17b43d074fc",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "[서울지방병무청] 병역판정검사 일자 및 장소 본인선택 안내",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161631&article.offset=0&articleLimit=10&noCat=29",
-      "date": ""
-    },
-    {
-      "id": "5ca4ea7090e3",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "[제26-61호] (산학협력단) 원격 제어 모듈 1개, 전압 출력 모듈 1개 외 14종(서정환 교수)",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161616&article.offset=0&articleLimit=10&noCat=36",
       "date": ""
     },
     {
