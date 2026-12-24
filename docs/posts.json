@@ -1,6 +1,30 @@
 {
-  "updated": "2026.12.23 13:42",
+  "updated": "2026.12.24 13:48",
   "posts": [
+    {
+      "id": "da8eee0f5b7d",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "단축근무 및 집중휴무 일정 안내 (26/12/24, 27/1/8, 27/1/15)",
+      "url": "https://www.hongik.ac.kr/kr/education/notice-grad.do?mode=view&articleNo=161922&noCat=383",
+      "date": ""
+    },
+    {
+      "id": "0331a6f07bbd",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "\"홍익대학교 AI 활용 윤리 가이드라인\" 배포 안내",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161916&article.offset=0&articleLimit=10&noCat=500",
+      "date": "첨부파일"
+    },
+    {
+      "id": "4bd11517b948",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "[제26-68호] 2027년 2월 서울 기숙사 대청소(사실, 휴게실 소파 및 매트리스커버 세탁)",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161908&article.offset=0&articleLimit=10&noCat=36",
+      "date": ""
+    },
     {
       "id": "2c3808172290",
       "source_id": "notice",
@@ -58,27 +82,11 @@
       "date": "첨부파일"
     },
     {
-      "id": "2a48f768740d",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "[정보전산원] 2026년 동계 방학 중  공용PC실 휴실 안내",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161836&article.offset=0&articleLimit=10&noCat=29",
-      "date": ""
-    },
-    {
-      "id": "e2fc9c5b337c",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "[서울지방병무청] 현역병 모집일정(2027년 1월) 안내",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161835&article.offset=0&articleLimit=10&noCat=29",
-      "date": "첨부파일"
-    },
-    {
-      "id": "ac2232c368cb",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "[세종캠퍼스] 2026학년도 전기(2027년 2월) 졸업예정자 전공명 선택 안내(2차)",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161834&article.offset=0&articleLimit=10&noCat=500",
+      "id": "18e3bea89433",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[홍보] 2027년(제7회) 부천디아스포라문학상」 후보작 추천 공모",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161918&article.offset=0&articleLimit=10",
       "date": ""
     },
     {
@@ -152,14 +160,6 @@
       "title": "[홍보] 「종로구의회 홍보캐릭터 공모전」",
       "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161666&article.offset=0&articleLimit=10",
       "date": "첨부파일"
-    },
-    {
-      "id": "1128688c1e0f",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[홍보][청년취업사관학교] AI⁺ Academy 교육생 모집",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161653&article.offset=0&articleLimit=10",
-      "date": ""
     }
   ]
 }
