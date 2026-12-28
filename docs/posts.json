@@ -1,6 +1,22 @@
 {
-  "updated": "2026.12.27 13:12",
+  "updated": "2026.12.28 13:41",
   "posts": [
+    {
+      "id": "ae6cf25e2a41",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "[이한열장학회] 2027년도 이한열장학생 선발",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=162014&article.offset=0&articleLimit=10&noCat=501",
+      "date": ""
+    },
+    {
+      "id": "85c8f4244bf8",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "2026학년도 동계계절학기 사이버강좌 수강 및 출결 처리 안내",
+      "url": "https://www.hongik.ac.kr/kr/education/notice-undergrad.do?mode=view&articleNo=161989&noCat=23",
+      "date": ""
+    },
     {
       "id": "da8eee0f5b7d",
       "source_id": "notice",
@@ -66,19 +82,43 @@
       "date": "첨부파일"
     },
     {
-      "id": "a475504160a8",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "2027학년도 1학기 학·석사연계과정 모집",
-      "url": "https://www.hongik.ac.kr/kr/education/notice-undergrad.do?mode=view&articleNo=161845&noCat=23",
+      "id": "4ce159636dbf",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[모집] 2027년 병무홍보요원(청춘예찬 기자단) 모집",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=162006&article.offset=0&articleLimit=10",
+      "date": ""
+    },
+    {
+      "id": "1af4e8c91d8b",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[모집] 2027년도 충남학사관(서울) 입사생 모집",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=162005&article.offset=0&articleLimit=10",
       "date": "첨부파일"
     },
     {
-      "id": "05b7275c0363",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "국제언어교육원 행정실 조교(영어권 담당) 채용 공고",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=161844&article.offset=0&articleLimit=10&noCat=35",
+      "id": "42c5c1ee17a1",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[홍보] 「군산콘텐츠팩토리」시설 홍보",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=162004&article.offset=0&articleLimit=10",
+      "date": "첨부파일"
+    },
+    {
+      "id": "93e400ae36f9",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "(홍보)[2027 공공기관 채용정보박람회] 박람회 개최 안내",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161992&article.offset=0&articleLimit=10",
+      "date": ""
+    },
+    {
+      "id": "f80dbf8ddc23",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[모집] 인천공항 가치점프 7기 대학생 교육봉사자 모집",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161990&article.offset=0&articleLimit=10",
       "date": "첨부파일"
     },
     {
@@ -120,46 +160,6 @@
       "title": "[공모전][SBS A&T] 크리크루 오픈 기념 SeeU Re:Voice 창작 공모전",
       "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161842&article.offset=0&articleLimit=10",
       "date": ""
-    },
-    {
-      "id": "bc58b614dfbe",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[모집][삼성생명] 2027 겨울 삼성생명 스페셜 금융아카데미 모집",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161841&article.offset=0&articleLimit=10",
-      "date": ""
-    },
-    {
-      "id": "4b6ed647ca6b",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[홍보] 강남청소년센터 2027년 제6기 대학생서포터즈 '포롱' 신규 모집·홍보",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161809&article.offset=0&articleLimit=10",
-      "date": ""
-    },
-    {
-      "id": "1b8f19d15acc",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[홍보][성신여자대학교] [CATCH-UP] 현업 시나리오 기반 AX직무 역량검사",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161785&article.offset=0&articleLimit=10",
-      "date": ""
-    },
-    {
-      "id": "4452d6149bb1",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[홍보] 2027년 김포시일시청소년쉼터(이동형) 자원활동가 모집 홍보",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161671&article.offset=0&articleLimit=10",
-      "date": ""
-    },
-    {
-      "id": "9562fc3b732b",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[홍보] 「종로구의회 홍보캐릭터 공모전」",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161666&article.offset=0&articleLimit=10",
-      "date": "첨부파일"
     }
   ]
 }
