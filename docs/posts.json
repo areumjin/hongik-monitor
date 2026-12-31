@@ -1,6 +1,38 @@
 {
-  "updated": "2026.12.30 13:51",
+  "updated": "2026.12.31 13:55",
   "posts": [
+    {
+      "id": "a0b7bcb06dff",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "홍익대학교 통합로그인(SSO) 2차인증 의무화 시행 안내 및 협조 요청",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=162308&article.offset=0&articleLimit=10&noCat=29",
+      "date": ""
+    },
+    {
+      "id": "6c77d8804758",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "[학생처] 교내 택배 배송 제한 및 차량 통제 안내",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=162299&article.offset=0&articleLimit=10&noCat=514",
+      "date": ""
+    },
+    {
+      "id": "99dbd474e41d",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "[제26-72호] 서울캠퍼스 26-2차 교육환경개선 산업디자인전공 소프트웨어 5종 라이선스 구입",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=162298&article.offset=0&articleLimit=10&noCat=36",
+      "date": ""
+    },
+    {
+      "id": "3cfaef3ceb0e",
+      "source_id": "notice",
+      "source_name": "공지사항",
+      "title": "전산 서비스 중단 안내",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=162297&article.offset=0&articleLimit=10&noCat=29",
+      "date": ""
+    },
     {
       "id": "c30628c51f75",
       "source_id": "notice",
@@ -50,36 +82,28 @@
       "date": ""
     },
     {
-      "id": "1f6deba8221c",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "[제26-71호] (서울캠퍼스 26-2차 교육환경개선)교양교육원 전자강의탁외 5종 구입 설치",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=162091&article.offset=0&articleLimit=10&noCat=36",
+      "id": "08a265f74a1a",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[홍보][교육비무료 + 훈련수당지급] AI 활용 해외 온라인플랫폼 마케터 양성과정",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=162328&article.offset=0&articleLimit=10",
       "date": ""
     },
     {
-      "id": "1d7176cc8a4f",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "[세종앵커사업단][모집] 계약학과(반도체‧소부장, AI‧로보틱스, 디지털콘텐츠) 분야 신규 교과목 개발 참여 교원 모집 안내(수정)",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=162086&article.offset=0&articleLimit=10&noCat=29",
+      "id": "2e6ca46ffeab",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[홍보] 국가기술자격 출제기준 개정사항 안내 및 ICT자격 홍보",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=162326&article.offset=0&articleLimit=10",
       "date": "첨부파일"
     },
     {
-      "id": "933c95158af8",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "[제26-70호] 서울캠퍼스 26-2차 교육환경개선 시각디자인전공 디지털인쇄기 1대 및 컬러드럼 24개 구입(재공고)",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=162071&article.offset=0&articleLimit=10&noCat=36",
-      "date": ""
-    },
-    {
-      "id": "020b713ea6e8",
-      "source_id": "notice",
-      "source_name": "공지사항",
-      "title": "[제26-69호] (산학협력단) 원격 제어 모듈 1개, 전압 출력 모듈 1개 외 14종(서정환 교수)(재공고)",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do?mode=view&articleNo=162070&article.offset=0&articleLimit=10&noCat=36",
-      "date": ""
+      "id": "76f8ad95b533",
+      "source_id": "event",
+      "source_name": "행사/공모전",
+      "title": "[홍보] 국가기술자격 출제기준 개정사항 안내 및 ICT자격 안내",
+      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=162301&article.offset=0&articleLimit=10",
+      "date": "첨부파일"
     },
     {
       "id": "df5a4c4daf62",
@@ -135,30 +159,6 @@
       "source_name": "행사/공모전",
       "title": "[모집] 인천공항 가치점프 7기 대학생 교육봉사자 모집",
       "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161990&article.offset=0&articleLimit=10",
-      "date": "첨부파일"
-    },
-    {
-      "id": "18e3bea89433",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[홍보] 2027년(제7회) 부천디아스포라문학상」 후보작 추천 공모",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161918&article.offset=0&articleLimit=10",
-      "date": ""
-    },
-    {
-      "id": "55ca5c613f05",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[홍보] HYUNDAI AI INSIGHT CAMPUS 2기 모집",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161897&article.offset=0&articleLimit=10",
-      "date": ""
-    },
-    {
-      "id": "1a1aaa30c24d",
-      "source_id": "event",
-      "source_name": "행사/공모전",
-      "title": "[홍보] EY한영-JA Growth to Professional 2027 대학생 참여자 모집",
-      "url": "https://www.hongik.ac.kr/kr/newscenter/event-contest.do?mode=view&articleNo=161880&article.offset=0&articleLimit=10",
       "date": "첨부파일"
     }
   ]
